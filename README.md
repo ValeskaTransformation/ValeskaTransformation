@@ -29,7 +29,7 @@ I come from enterprise IT, where I supported 1,200+ users across Active Director
 
 
 [linkedin]: https://www.linkedin.com/in/jarrett-frazier/
-
+[instagram]: https://www.instagram.com/valeskatransformation/
 <!--
 **joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
