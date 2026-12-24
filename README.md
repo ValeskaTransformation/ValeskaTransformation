@@ -1,25 +1,58 @@
 <h1>Hi, I'm Jarrett! </h1>
-Cybersecurity Analyst | SOC, Detection & Response | Identity & Access | Automation
+# Cybersecurity Portfolio
 
-I come from enterprise IT, where I supported 1,200+ users across Active Directory, Azure AD, networking, and endpoints. I've moved that hands-on foundation into security operations: SIEM monitoring, threat detection, incident response, and security-focused investigations. After completing the Per Scholas cybersecurity program, I build small tools and labs to sharpen those skills and put them on display here.
+Welcome! This GitHub profile showcases my hands-on cybersecurity projects, technical learning, and practical security operations experience.
 
-- 🔭 I'm currently working on a Splunk detection-query library and PowerShell scripts that automate security and identity checks
-- 🌱 I'm currently learning SIEM detection engineering (SPL searches, dashboards, alerts) and Microsoft security fundamentals
-- 👯 I'm looking to collaborate on detection rules, security automation scripts, and home-lab projects
-- 🤔 I'm looking for help with breaking into SOC and detection & response roles, and with feedback on my project write-ups
-- 💬 Ask me about Active Directory, Azure AD, identity & access, supporting enterprise users, and PowerShell/Bash automation
-- 📫 How to reach me: [jarrett.frazier88@outlook.com]
-- 😄 Pronouns: [He/Him]
-- ⚡ Fun fact: I collect shoes and love cars, and my gym playlist is basically my personality
-<h2>👨‍💻 Cybersecurity Projects:</h2>
+## About Me
+
+I am developing my cybersecurity skills through hands-on projects focused on Security Operations, threat detection, incident investigation, phishing analysis, and vulnerability management.
+
+My goal is to apply practical security knowledge to real-world cybersecurity challenges.
+
+## Technical Skills & Tools
+
+- **SIEM:** Splunk
+- **Operating Systems:** Windows 11
+- **Security Analysis:** Windows Security Event Logs, authentication monitoring
+- **Email Security:** Phishing analysis, SPF, DKIM, DMARC
+- **Vulnerability Management:** CVSS, EPSS, risk prioritization
+- **Frameworks:** MITRE ATT&CK
+- **Documentation:** Incident reports, remediation plans, risk assessments
+- **Platforms:** GitHub
+
+## Featured Cybersecurity Projects
+
+### 1. SOC Incident Investigation & SIEM Threat Detection Lab
+
+A hands-on investigation using Splunk and Windows Security Event Logs to identify suspicious login activity, analyze authentication events, and document security findings.
+
+[View Project](https://github.com/ValeskaTransformation/SOC-Incident-Investigation-)
+
+### 2. Phishing Email Investigation Lab
+
+A simulated phishing investigation demonstrating suspicious domain identification, email authentication analysis, URL investigation, MITRE ATT&CK mapping, and incident reporting.
+
+[View Project](https://github.com/ValeskaTransformation/Phishing-Email-Investigation-Lab)
+
+### 3. Vulnerability Management & Risk Prioritization Lab
+
+A simulated vulnerability management project demonstrating CVSS and EPSS analysis, risk prioritization, vulnerability validation, remediation planning, and risk acceptance.
+
+[View Project](https://github.com/ValeskaTransformation/Vulnerability-Management-Risk-Prioritization-Lab)
+
+## Career Interests
+
+- Security Operations Center (SOC) Analyst
+- Cybersecurity Operations
+- Incident Response
+- Threat Detection and Analysis
+- Vulnerability Management
+
+## Continuous Learning
+
+I am continuously strengthening my cybersecurity knowledge through certification preparation, hands-on labs, practical investigations, and portfolio development.
 
 
-- Security Risk Assessment 
-- Phishing Email Investigation Lab
-- SOC Incident Investigation & SIEM Threat Detection Lab
-- Vulnerability Management Risk Prioritization Lab
-
-<h2> Certifications </h2>
 
 
 
