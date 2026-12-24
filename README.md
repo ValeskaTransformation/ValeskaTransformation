@@ -13,8 +13,11 @@ I come from enterprise IT, where I supported 1,200+ users across Active Director
 - ⚡ Fun fact: I collect shoes and love cars, and my gym playlist is basically my personality
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
- - [Active Directory Home Lab] 
--
+
+- Security Risk Assessment 
+- Phishing Email Investigation Lab
+- SOC Incident Investigation & SIEM Threat Detection Lab
+- Vulnerability Management Risk Prioritization Lab
 
 <h2> Certifications </h2>
 
