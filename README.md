@@ -1,5 +1,5 @@
 <h1>Hi, I'm Jarrett! </h1>
-# Cybersecurity Portfolio
+Cybersecurity Portfolio
 
 Welcome! This GitHub profile showcases my hands-on cybersecurity projects, technical learning, and practical security operations experience.
 
